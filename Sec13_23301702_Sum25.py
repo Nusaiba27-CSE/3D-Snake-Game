@@ -541,7 +541,7 @@ def draw_snake_head_with_features(x, y, direction):
     glPopMatrix()
 
     # Calculate eye positions based on direction
-    eye_offset = head_radius * 0.4
+    eye_offset = head_radius * 0.9
     eye_height = head_radius * 1.2
 
     if direction == 'up':
@@ -570,7 +570,7 @@ def draw_snake_head_with_features(x, y, direction):
         glPopMatrix()
 
     # Draw a small nose/mouth indicator
-    nose_size = eye_radius * 0.5
+    nose_size = eye_radius * 0.8
     glColor3f(0.0, 0.0, 0.0)  # Black nose
 
     if direction == 'up':
@@ -733,7 +733,7 @@ def showScreen():
             stage_transition = False
         else:
             draw_hud_background(340, 360, 320, 100)
-            draw_text(420, 430, "LIFE LOST!", GLUT_BITMAP_HELVETICA_18, (1.0,0.5,0.2))
+            draw_text(420, 430, "WELCOME TO STAGE {stage}", GLUT_BITMAP_HELVETICA_18, (1.0,0.5,0.2))
             draw_text(380, 410, f"Lives Remaining: {lives}", color=(1.0,0.8,0.8))
             draw_text(400, 390, "Press 'S' to continue", color=(0.8,0.8,1.0))
     elif not running:
